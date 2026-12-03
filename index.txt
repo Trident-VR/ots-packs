@@ -1,0 +1,6 @@
+1000|VRChat life|On The Spot|20|0|1
+1001|Gamer hour|On The Spot|20|0|1
+1002|Late night thoughts|On The Spot|20|0|1
+1003|Screen time|On The Spot|20|0|1
+1004|What if|On The Spot|20|0|1
+1005|Friends and housemates|On The Spot|20|0|1
