@@ -1,0 +1,24 @@
+name=VRChat life
+author=On The Spot
+mature=0
+---
+What's the strangest avatar you've ever had a serious conversation with?
+Which world do you take every new friend to, and why that one?
+What's the latest you've stayed up in VRChat, and what kept you there?
+What's your most embarrassing moment with your microphone on?
+Which avatar of yours gets the biggest reaction, and what is the reaction?
+What did you do in your first hour in VRChat that you'd never do now?
+Tell us about the kindest stranger you've met in a public world.
+What's the funniest thing you've overheard while walking past a group?
+Which world would you live in if you had to pick one for good?
+What's a VRChat habit that has leaked into your real life?
+What's the worst time your headset, controller or cable has let you down?
+Who is the most memorable person you met once and never found again?
+What's the most chaotic public instance you've ever walked into?
+What do you tell people when they ask what you actually do in here?
+What's the best event, show or party you've been to in VR?
+What's your move when you join a room where you know nobody?
+What have you walked into in real life while wearing a headset?
+Which game world do you always lose at and keep going back to?
+What's the longest you've spent choosing an avatar instead of doing anything?
+What would you build if you could make a world in one afternoon?
