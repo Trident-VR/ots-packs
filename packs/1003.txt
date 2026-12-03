@@ -1,0 +1,24 @@
+name=Screen time
+author=On The Spot
+mature=0
+---
+Which film have you seen the most times, and what's the count?
+What show did you finish and immediately miss?
+Which song do you know every word of and wish you didn't?
+What's the last thing that made you cry on a screen?
+Which fictional character do you take personally when people insult them?
+What ending made you want your hours back?
+What's your comfort rewatch when the day has gone badly?
+Which film do you quote so often that people have asked you to stop?
+What's the best concert, gig or live show you've been to?
+Which theme tune can you sing from start to finish? Prove it.
+Which villain did you secretly agree with?
+What album or playlist got you through a rough patch?
+Which sequel should never have been made?
+What do you put on in the background and never actually watch?
+Which actor could play you, and who would the studio cast instead?
+What's the strangest corner of the internet you've spent a whole night in?
+Which show do you pretend you've seen so the conversation can move on?
+What's the first album, single or track you paid for yourself?
+What's a film you walked out of or switched off, and at which scene?
+Whose voice should narrate your life, and what's the opening line?
