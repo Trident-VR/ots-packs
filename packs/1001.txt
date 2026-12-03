@@ -1,0 +1,24 @@
+name=Gamer hour
+author=On The Spot
+mature=0
+---
+Which game have you put the most hours into, and was it worth it?
+What's the angriest a game has ever made you, and what did you do?
+Which boss, level or puzzle beat you so badly you still think about it?
+What's the best moment you've ever had playing with friends?
+Which game would you erase from your memory just to play it fresh?
+What's the cheapest trick you've used to win, and do you regret it?
+Which game character would make the worst housemate?
+Which famous game did you give up on, and at what point?
+What's the worst purchase you've made inside a game?
+Which game world would you survive in the longest, and how?
+What did you rage quit most recently, and how long before you went back?
+Which game soundtrack do you still listen to?
+What's the first game you remember staying up too late for?
+Who taught you to play games, and what did they get wrong?
+Which side quest did you take far more seriously than the main story?
+What's your excuse when you lose, and does anyone believe it?
+Which game did you buy, never play, and still refuse to delete?
+What's the most impressive thing you've done in a game that nobody saw?
+Pick a role: healer, tank or the one who runs in first. Explain yourself.
+Which old game deserves a remake, and what must they not change?
