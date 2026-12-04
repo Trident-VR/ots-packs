@@ -4,7 +4,7 @@ mature=0
 ---
 Which friend would you call at three in the morning, and why them?
 What's the worst thing a housemate or sibling has done with your stuff?
-Who in your life gives the best advice and the worst?
+Who in your life gives the best advice, and who gives the worst?
 What's a tradition you and a friend have that makes no sense to anyone else?
 Which friend would last longest on a desert island, and who goes first?
 What's the longest you've gone without speaking to a close friend, and who broke it?
@@ -13,7 +13,7 @@ What's the nicest thing a friend has done that they've probably forgotten?
 What do your friends come to you for?
 Which friend's cooking do you fear?
 What's the pettiest thing that nearly ended a friendship?
-Who do you become a worse person around, in the fun way?
+Which friend brings out the troublemaker in you?
 What's the best group chat name you've been part of, and the story behind it?
 Which friend would you trust with your phone unlocked for an hour?
 What's a lesson a friend taught you without meaning to?
