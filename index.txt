@@ -4,4 +4,4 @@
 1003|Screen time|On The Spot|20|0|1
 1004|What if|On The Spot|20|0|1
 1005|Friends and housemates|On The Spot|20|0|1
-1006|test|Rexo|4|1|0
+1006|test|Rexo|8|1|0
